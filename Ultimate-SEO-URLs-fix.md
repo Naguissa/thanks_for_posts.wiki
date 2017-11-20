@@ -1,12 +1,12 @@
-I recieved a report about this extension colliding with Ultimate SEO URLs extension for phpBB 3.2 (I even didn't know that USU extension was compatible with phpBB 3.2).
+I received a report about this extension colliding with Ultimate SEO URLs extension for phpBB 3.2 (I even didn't know that USU extension was compatible with phpBB 3.2).
 
 Dealing with the issue I managed to get a JS that is able to deal with it and replicate needed steps in AJAX to make it work.
 
-With this fix all messages will be supressed. You can modify it to show that messages at these points:
+With this fix all messages will be suppressed. You can modify it to show that messages at these points:
 
 `// You can see response message as: response.MESSAGE_TEXT`
 
-You need to add this scipt anywere (modify template files, add in any ad management extension, etc):
+You need to add this script anywere (modify template files, add in any ad management extension, etc):
 
 ```
 $(document).ready(function () {
