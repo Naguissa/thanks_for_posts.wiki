@@ -6,7 +6,7 @@ With this fix all messages will be suppressed. You can modify it to show that me
 
 `// You can see response message as: response.MESSAGE_TEXT`
 
-You need to add this script anywere (modify template files, add in any ad management extension, etc):
+You need to add this script anywhere (modify template files, add in any ad management extension, etc). You can use Advertisement Management approved extension to do so, https://www.phpbb.com/customise/db/extension/ads/
 
 ```
 $(document).ready(function () {
